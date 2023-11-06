@@ -23,5 +23,17 @@
 # Git 규칙
 ## branch 규칙
 - 이슈 기반으로 브랜치를 나눠서 작업한다.
-- 브렌치 네이밍은 [#이슈번호]-feature/feat-name
-
+- 브렌치 네이밍은 #이슈번호-feature/feat-name
+## commit 규칙
+`feat:상세화면 추가`
+ - feat: 기능 추가
+ - fix: 버그 수정
+ - docs: 문서 수정
+ - test: 테스트 작성
+ - refactor: 리팩토링
+ - style: 코드 스타일 변경 (코드 포매팅, 세미콜론 누락 등)
+ - test: 테스트 코드, 테스트 코드 리팩토링
+ - refactor: 리팩토링
+ - build: 빌드 파일 수정
+ - chore: 자잘한 수정
+ - package: 패키지 관련 수정
