@@ -23,10 +23,5 @@
 # Git 규칙
 ## branch 규칙
 - 이슈 기반으로 브랜치를 나눠서 작업한다.
-- 브렌치 네이밍은 [#이슈번호] feature/feat-name
+- 브렌치 네이밍은 [#이슈번호]-feature/feat-name
 
-코드는 feature/feat-name 브랜치에서 작업한다.
-feature가 완료되면 develop으로 merge한다.
-데모를 위해 develop을 release로 복사한다.
-데모 준비 과정에서 발견한 오류들은 hotfix/***로 해결하고, 해결 후에는 다시 release로 merge한다.
-release에서 검증이 완료되면 master로 보낸다.
