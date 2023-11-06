@@ -2,6 +2,7 @@
 
 ## 프로젝트 소개
 - 📔 [그라운드 룰](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%F0%9F%93%94-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
+- 🎨 [앱 디자인]()
 
 ## 주간 스프린트
 
