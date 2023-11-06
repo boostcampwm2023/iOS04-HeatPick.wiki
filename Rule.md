@@ -23,9 +23,9 @@
 # Git 규칙
 ## branch 규칙
 - 이슈 기반으로 브랜치를 나눠서 작업한다.
-- 브랜치 네이밍은 #이슈번호-feature/feat-name
+- 브랜치 네이밍은 `#이슈번호-feature/feat-name`
 ## commit 규칙
-- ex) feat:상세화면 추가
+- 커밋 네이밍은 `feat:상세화면 추가`
  - feat: 기능 추가
  - fix: 버그 수정
  - docs: 문서 수정
