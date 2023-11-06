@@ -7,6 +7,13 @@
 
 
 ## 🏃🏻 주간 스프린트
+<details>
+<summary>1주차 회의록</summary>
+<div markdown="1">       
 - [1주차 회의록](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+
+</div>
+</details>
+
 
 ## 🧐 주간 회고
