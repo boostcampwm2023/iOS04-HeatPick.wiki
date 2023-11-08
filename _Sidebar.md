@@ -12,3 +12,5 @@
 
 
 ## 🧐 주간 회고
+
+## [🙇🏻 멘토링 일지](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80#-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)
