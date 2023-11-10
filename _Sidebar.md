@@ -13,6 +13,7 @@
 
 
 
-## 🧐 주간 회고
+## 🧐 프로젝트 현황 공유
+- [1주차](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/1%EC%A3%BC%EC%B0%A8-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%98%84%ED%99%A9-%EA%B3%B5%EC%9C%A0)
 
 ## [🙇🏻 멘토링 일지](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80#-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)
