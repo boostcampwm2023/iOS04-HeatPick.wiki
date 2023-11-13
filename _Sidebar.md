@@ -6,7 +6,7 @@
 - 📇 [템플릿](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%F0%9F%93%87-%ED%85%9C%ED%94%8C%EB%A6%BF)
 - 📝 [API](https://junbok97.notion.site/junbok97/HeatPick-API-5773319977624e3f898bc3952ed6080e)
 
-## 기획 회의록
+## 🤔 기획 회의록
 - [10월 11일 (수) 기획 회의](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/10%EC%9B%94-11%EC%9D%BC-(%EC%88%98)-%EA%B8%B0%ED%9A%8D-%ED%9A%8C%EC%9D%98)
 - [10월 12일 (목) 기획 회의](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/10%EC%9B%94-12%EC%9D%BC-(%EB%AA%A9)-%EA%B8%B0%ED%9A%8D-%ED%9A%8C%EC%9D%98)
 - [10월 17일 (화) 기획 회의](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/10%EC%9B%94-17%EC%9D%BC-(%ED%99%94)-%EA%B8%B0%ED%9A%8D-%ED%9A%8C%EC%9D%98)
@@ -16,7 +16,7 @@
 - [2주차 회의록](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 
-## 🧐 프로젝트 현황 공유
+## 👀 프로젝트 현황 공유
 - [1주차](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/1%EC%A3%BC%EC%B0%A8-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%98%84%ED%99%A9-%EA%B3%B5%EC%9C%A0)
 
 ## 💪 개인 회고
