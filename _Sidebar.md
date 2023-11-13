@@ -5,7 +5,7 @@
 - 📇 [템플릿](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%F0%9F%93%87-%ED%85%9C%ED%94%8C%EB%A6%BF)
 
 ## 🔨 프로젝트 소개
-- 🍎 [iOS 요구사항](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/iOS-%EA%B8%B0%EB%8A%A5-%EB%B0%8F-%EB%B9%84%EA%B8%B0%EB%8A%A5-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD)
+- 🍎 [iOS 요구사항](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/iOS-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD)
 - 🌐 [Backend 요구사항](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/Backend-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD)
 - 🎨 [앱 디자인](https://www.figma.com/file/sKuM4zMuSVKnHoZzEppqOV/%EB%B6%80%EC%8A%A4%ED%8A%B8%EC%BA%A0%ED%94%84-%EA%B7%B8%EB%A3%B9-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8?type=design&node-id=0%3A1&mode=design&t=SIloOfX3kCUMJh6u-1)
 - 📝 [API](https://junbok97.notion.site/junbok97/HeatPick-API-5773319977624e3f898bc3952ed6080e)
