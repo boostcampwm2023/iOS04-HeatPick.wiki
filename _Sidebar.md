@@ -1,10 +1,15 @@
 # 🔥 HeatPick
 
-## 🔨 프로젝트 소개
+## 🧑🏻‍💻 팀 소개
 - 🏝️ [그라운드 룰](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%F0%9F%8F%9D%EF%B8%8F-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
-- 🎨 [앱 디자인](https://www.figma.com/file/sKuM4zMuSVKnHoZzEppqOV/%EB%B6%80%EC%8A%A4%ED%8A%B8%EC%BA%A0%ED%94%84-%EA%B7%B8%EB%A3%B9-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8?type=design&node-id=0%3A1&mode=design&t=SIloOfX3kCUMJh6u-1)
 - 📇 [템플릿](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%F0%9F%93%87-%ED%85%9C%ED%94%8C%EB%A6%BF)
+
+## 🔨 프로젝트 소개
+- [🍎 iOS 요구사항](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/iOS-%EA%B8%B0%EB%8A%A5-%EB%B0%8F-%EB%B9%84%EA%B8%B0%EB%8A%A5-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD)
+- [🌐 Backend 요구사항](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/Backend-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD)
+- 🎨 [앱 디자인](https://www.figma.com/file/sKuM4zMuSVKnHoZzEppqOV/%EB%B6%80%EC%8A%A4%ED%8A%B8%EC%BA%A0%ED%94%84-%EA%B7%B8%EB%A3%B9-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8?type=design&node-id=0%3A1&mode=design&t=SIloOfX3kCUMJh6u-1)
 - 📝 [API](https://junbok97.notion.site/junbok97/HeatPick-API-5773319977624e3f898bc3952ed6080e)
+
 
 ## 🤔 기획 회의록
 - [10월 11일 (수) 기획 회의](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/10%EC%9B%94-11%EC%9D%BC-(%EC%88%98)-%EA%B8%B0%ED%9A%8D-%ED%9A%8C%EC%9D%98)
