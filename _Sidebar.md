@@ -10,7 +10,7 @@
 ## 🏃🏻 주간 스프린트
 - [기획 회의록](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%EA%B8%B0%ED%9A%8D-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [1주차 회의록](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-
+- [2주차 회의록](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 
 ## 🧐 프로젝트 현황 공유
