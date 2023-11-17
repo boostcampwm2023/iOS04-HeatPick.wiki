@@ -2,7 +2,20 @@
 
 ## 🧑🏻‍💻 팀 소개
 - 🏝️ [그라운드 룰](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%F0%9F%8F%9D%EF%B8%8F-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
-- 📇 [템플릿](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%F0%9F%93%87-%ED%85%9C%ED%94%8C%EB%A6%BF)
+
+<details>
+<summary>
+<h2>📇 템플릿</h2>
+</summary>
+<div markdown="1">
+
+- [Issue](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B%ED%85%9C%ED%94%8C%EB%A6%BF%5D-Issue)
+- [Pull requests](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B%ED%85%9C%ED%94%8C%EB%A6%BF%5D-Pull-requests)
+- [개인 회고](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B%ED%85%9C%ED%94%8C%EB%A6%BF%5D-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0)
+
+</div>
+</details>
+
 
 ## 🔨 프로젝트 소개
 - 🍎 [iOS 요구사항](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/iOS-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD)
@@ -13,9 +26,9 @@
 
 <details>
 <summary>
-<h2> 🤔 기획 회의록</h2>
+<h2>🤔 기획 회의록</h2>
 </summary>
-<div markdown="0">
+<div markdown="1">
 
 - [10월 11일 (수)](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B%EA%B8%B0%ED%9A%8D-%ED%9A%8C%EC%9D%98%5D-10%EC%9B%94-11%EC%9D%BC-(%EC%88%98))
 - [10월 12일 (목)](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B%EA%B8%B0%ED%9A%8D-%ED%9A%8C%EC%9D%98%5D-10%EC%9B%94-12%EC%9D%BC-(%EB%AA%A9))
@@ -28,7 +41,7 @@
 
 <details>
 <summary>
-<h2> 📝 1주차</h2>
+<h2>📝 1주차</h2>
 </summary>
 <div markdown="1">
 
@@ -59,9 +72,9 @@
 
 <details>
 <summary>
-<h2> 📝 2주차</h2>
+<h2>📝 2주차</h2>
 </summary>
-<div markdown="2">
+<div markdown="1">
 
 ## 🏃🏻 데일리 스크럼
 - [11월 13일 (월)](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B2%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-11%EC%9B%94-13%EC%9D%BC-(%EC%9B%94))
