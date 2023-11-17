@@ -42,7 +42,7 @@
 - [11월 7일 (화)](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80#-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)
 
 ## 👀 프로젝트 현황 공유
-- [프로젝트 현황 공유 피드백](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/1%EC%A3%BC%EC%B0%A8-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%98%84%ED%99%A9-%EA%B3%B5%EC%9C%A0)
+- [피드백](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/1%EC%A3%BC%EC%B0%A8-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%98%84%ED%99%A9-%EA%B3%B5%EC%9C%A0)
 
 ## 🙋🏻 팀 회고
 - [11월 10일 (금)](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B1%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0%5D-11%EC%9B%94-10%EC%9D%BC-(%1D%EA%B8%88))
@@ -70,7 +70,7 @@
 - [11월 16일 (목)]()
 
 ## 👀 프로젝트 현황 공유
-- [프로젝트 현황 공유 피드백]()
+- [피드백]()
 
 ## 💪 개인 회고
 - [이준복]()
