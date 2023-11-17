@@ -18,19 +18,8 @@
 - [10월 24일 (화) 기획 회의](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/10%EC%9B%94-24%EC%9D%BC-(%ED%99%94)-%EA%B8%B0%ED%9A%8D-%ED%9A%8C%EC%9D%98)
 
 ## 🏃🏻 주간 스프린트
-- [1주차 회의록](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [2주차 회의록](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
-
-
-
-## 💪 개인 회고
-### 1주차
-- [이준복](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0-%E2%80%90-%EC%9D%B4%EC%A4%80%EB%B3%B5)
-- [임정민](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0-%E2%80%90-%EC%9E%84%EC%A0%95%EB%AF%BC)
-- [홍성준](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0-%E2%80%90-%ED%99%8D%EC%84%B1%EC%A4%80)
-- [정세호](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0-%E2%80%90-%EC%A0%95%EC%84%B8%ED%98%B8)
-- [최검기](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0-%E2%80%90-%EC%B5%9C%EA%B2%80%EA%B8%B0)
 
 
 
