@@ -11,16 +11,19 @@
 - 📝 [API](https://junbok97.notion.site/junbok97/HeatPick-API-5773319977624e3f898bc3952ed6080e)
 
 
-## 🤔 기획 회의록
+<details>
+<summary>
+<h2> 🤔 기획 회의록</h2>
+</summary>
+<div markdown="0">
+
 - [10월 11일 (수) 기획 회의](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/10%EC%9B%94-11%EC%9D%BC-(%EC%88%98)-%EA%B8%B0%ED%9A%8D-%ED%9A%8C%EC%9D%98)
 - [10월 12일 (목) 기획 회의](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/10%EC%9B%94-12%EC%9D%BC-(%EB%AA%A9)-%EA%B8%B0%ED%9A%8D-%ED%9A%8C%EC%9D%98)
 - [10월 17일 (화) 기획 회의](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/10%EC%9B%94-17%EC%9D%BC-(%ED%99%94)-%EA%B8%B0%ED%9A%8D-%ED%9A%8C%EC%9D%98)
 - [10월 24일 (화) 기획 회의](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/10%EC%9B%94-24%EC%9D%BC-(%ED%99%94)-%EA%B8%B0%ED%9A%8D-%ED%9A%8C%EC%9D%98)
 
-## 🏃🏻 주간 스프린트
-- [2주차 회의록](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-
-
+</div>
+</details>
 
 
 <details>
@@ -44,7 +47,31 @@
 - [홍성준](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0-%E2%80%90-%ED%99%8D%EC%84%B1%EC%A4%80)
 - [정세호](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0-%E2%80%90-%EC%A0%95%EC%84%B8%ED%98%B8)
 - [최검기](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0-%E2%80%90-%EC%B5%9C%EA%B2%80%EA%B8%B0)
+</div>
+</details>
 
+
+<details>
+<summary>
+<h2> 📝 2주차</h2>
+</summary>
+<div markdown="2">
+
+## 🏃🏻 데일리 스크럼
+- [2주차 회의록](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+
+## 🙇🏻 멘토링 일지 
+- [11월 16일 (목)]()
+
+## 👀 프로젝트 현황 공유
+- [프로젝트 현황 공유 피드백]()
+
+## 💪 개인 회고
+- [이준복]()
+- [임정민]()
+- [홍성준]()
+- [정세호]()
+- [최검기]()
 
 </div>
 </details>
