@@ -71,7 +71,7 @@
 
 
 ## 🙇🏻 멘토링 일지 
-- [11월 16일 (목)](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B2%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80%5D-11%EC%9B%94-17%EC%9D%BC-(%EB%AA%A9))
+- [11월 16일 (목)](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B2%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80%5D-11%EC%9B%94-16%EC%9D%BC-(%EB%AA%A9))
 
 ## 👀 프로젝트 현황 공유
 - [피드백]()
