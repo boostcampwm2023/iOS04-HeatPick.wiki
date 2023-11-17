@@ -84,7 +84,7 @@
 - [임정민](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/2주차-개인회고-%E2%80%90-임정민)
 - [홍성준](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/2%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0-%E2%80%90-%ED%99%8D%EC%84%B1%EC%A4%80)
 - [정세호]()
-- [최검기]()
+- [최검기](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/2%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0-%E2%80%90-%EC%B5%9C%EA%B2%80%EA%B8%B0)
 
 </div>
 </details>
