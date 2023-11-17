@@ -16,6 +16,9 @@
 - 학습할 거리가 많음
   - Router (Coordinator)
   - Factory (Builder)
+- Modern-RIBs 사용
+  - RxSwift의 의존성을 없애고 Combine으로 대체한 Modern-RIBs 사용
+  - Combine이 RxSwift에 비해 가볍고 RIBs 사용에 필요한 기능을 대체 가능함
 
 ## 클린 아키텍처
 - 서로에 대한 역할이 잘 나눠져있음
