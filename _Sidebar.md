@@ -109,6 +109,7 @@
 <h2>📝 3주차</h2>
 </summary>
 <div markdown="1">
+
 - [🎯 3주차 목표](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%F0%9F%8E%AF-3%EC%A3%BC%EC%B0%A8-%EB%AA%A9%ED%91%9C)
 
 ## 🏃🏻 데일리 스크럼
