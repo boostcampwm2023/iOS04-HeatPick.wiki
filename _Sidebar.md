@@ -110,7 +110,7 @@
 </summary>
 <div markdown="1">
 
-- [🎯 3주차 목표](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B3%EC%A3%BC%EC%B0%A8%5D-%EC%A3%BC%EA%B0%84-%EB%AA%A9%ED%91%9C)
+- [🎯 3주차 목표](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B3%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%EB%AA%A9%ED%91%9C%5D--11%EC%9B%94-20%EC%9D%BC-(%EC%9B%94))
 
 ## 🏃🏻 데일리 스크럼
 - [11월 20일 (월)](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B3%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-11%EC%9B%94-20%EC%9D%BC-(%EC%9B%94))
