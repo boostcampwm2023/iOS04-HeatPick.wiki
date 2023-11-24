@@ -132,7 +132,7 @@
 - [11월 24일 (금)]
 
 ## 🙋🏻 팀 회고
-- [11월 24일 (금)]
+- [11월 24일 (금)](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B3%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0%5D-11%EC%9B%94-24%EC%9D%BC(%EA%B8%88))
 
 ## 💪 개인 회고
 - [이준복]
