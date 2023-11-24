@@ -129,7 +129,7 @@
 - [11월 21일 (화)](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B3%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80%5D-11%EC%9B%94-21%EC%9D%BC-(%ED%99%94))
 
 ## 👀 프로젝트 현황 공유
-- [11월 24일 (금)]
+- [11월 24일 (금)](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B3%EC%A3%BC%EC%B0%A8-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%98%84%ED%99%A9-%EA%B3%B5%EC%9C%A0%5D-11%EC%9B%94-24%EC%9D%BC-(%EA%B8%88))
 
 ## 🙋🏻 팀 회고
 - [11월 24일 (금)](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B3%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0%5D-11%EC%9B%94-24%EC%9D%BC(%EA%B8%88))
