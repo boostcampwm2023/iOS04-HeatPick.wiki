@@ -135,7 +135,7 @@
 - [11월 24일 (금)](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B3%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0%5D-11%EC%9B%94-24%EC%9D%BC(%EA%B8%88))
 
 ## 💪 개인 회고
-- [이준복]
+- [이준복](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B3%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%5D-%EC%9D%B4%EC%A4%80%EB%B3%B5)
 - [임정민]
 - [홍성준](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B3%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%5D-%ED%99%8D%EC%84%B1%EC%A4%80)
 - [정세호]
