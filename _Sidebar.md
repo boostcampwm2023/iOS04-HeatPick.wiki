@@ -156,7 +156,7 @@
 - [🎯 4주차 목표]
 
 ## 🏃🏻 데일리 스크럼
-- [11월 27일 (월)]
+- [11월 27일 (월)](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B4%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-11%EC%9B%94-27%EC%9D%BC-(%EC%9B%94))
 - [11월 28일 (화)]
 - [11월 29일 (수)]
 - [11월 30일 (목)]
