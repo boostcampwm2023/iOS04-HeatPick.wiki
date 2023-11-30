@@ -122,7 +122,7 @@
 - [11월 20일 (월)](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B3%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-11%EC%9B%94-20%EC%9D%BC-(%EC%9B%94))
 - [11월 21일 (화)](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B3%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-11%EC%9B%94-21%EC%9D%BC-(%ED%99%94))
 - [11월 22일 (수)](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B3%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-11%EC%9B%94-22%EC%9D%BC-(%EC%88%98))
-- [11월 23일 (목)](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B3주차-데일리스크럼%5D-11월-23일-목)
+- [11월 23일 (목)](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B3%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-11%EC%9B%94-23%EC%9D%BC-(%EB%AA%A9))
 
 
 ## 🙇🏻 멘토링 일지 
