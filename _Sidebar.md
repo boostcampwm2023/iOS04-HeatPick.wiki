@@ -187,7 +187,7 @@
 </summary>
 <div markdown="1">
 
-- [🎯 5주차 목표]()
+- [🎯 5주차 목표](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/5주차-목표)
 
 ## 🏃🏻 데일리 스크럼
 - [12월 04일 (월)]()
