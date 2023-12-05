@@ -191,7 +191,7 @@
 
 ## 🏃🏻 데일리 스크럼
 - [12월 04일 (월)]()
-- [12월 05일 (화)]()
+- [12월 05일 (화)](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B5%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-12%EC%9B%94-05%EC%9D%BC-%ED%99%94%EC%9A%94%EC%9D%BC)
 - [12월 06일 (수)]()
 - [12월 07일 (목)]()
 
