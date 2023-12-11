@@ -234,7 +234,7 @@
 
 ### 1주차
 - [(예시)이준복 - 제목](링크)
-
+- [홍성준 - 아키텍처 구조](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B1%EC%A3%BC%EC%B0%A8-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-%ED%99%8D%EC%84%B1%EC%A4%80)
 
 ### 2주차
 
