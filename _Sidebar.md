@@ -43,6 +43,67 @@
 
 <details>
 <summary>
+<h2>🎯 주차별 목표</h2>
+</summary>
+<div markdown="1">
+
+</div>
+</details>
+
+
+<details>
+<summary>
+<h2>🏃🏻 데일리 스크럼</h2>
+</summary>
+<div markdown="1">
+
+</div>
+</details>
+
+
+<details>
+<summary>
+<h2>🙇🏻 멘토링 일지</h2>
+</summary>
+<div markdown="1">
+
+</div>
+</details>
+
+
+<details>
+<summary>
+<h2>🙋🏻 팀 회고</h2>
+</summary>
+<div markdown="1">
+
+</div>
+</details>
+
+
+<details>
+<summary>
+<h2>👀 프로젝트 현황 공유</h2>
+</summary>
+<div markdown="1">
+
+</div>
+</details>
+
+
+<details>
+<summary>
+<h2>👀 프로젝트 현황 공유</h2>
+</summary>
+<div markdown="1">
+
+</div>
+</details>
+
+
+
+<details>
+<summary>
 <h2>📝 1주차</h2>
 </summary>
 <div markdown="1">
