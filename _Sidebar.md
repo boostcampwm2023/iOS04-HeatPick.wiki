@@ -27,8 +27,13 @@
 
 
 
-
-
+<details>
+<summary>
+<h2>🤷🏻 의사 결정록</h2>
+</summary>
+<div markdown="1">
+</div>
+</details>
 
 <details>
 <summary>
@@ -219,7 +224,6 @@
 
 </div>
 </details>
-
 
 
 
