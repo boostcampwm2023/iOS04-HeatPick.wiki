@@ -27,20 +27,6 @@
 
 
 
-<details>
-<summary>
-<h2>🤷🏻 의사 결정록</h2>
-</summary>
-<div markdown="1">
-- [(예시) 의사결정 과정 ~~~]
-
-</div>
-</details>
-
-
-
-
-
 
 
 <details>
@@ -56,6 +42,24 @@
 
 </div>
 </details>
+
+
+
+
+<details>
+<summary>
+<h2>🤷🏻 의사 결정록</h2>
+</summary>
+<div markdown="1">
+- [(예시) 의사결정 과정 ~~~]
+
+</div>
+</details>
+
+
+
+
+
 
 
 <details>
@@ -128,6 +132,7 @@
 
 
 
+
 <details>
 <summary>
 <h2>🙇🏻 멘토링 일지</h2>
@@ -142,6 +147,7 @@
 
 </div>
 </details>
+
 
 
 
@@ -168,6 +174,8 @@
 
 
 
+
+
 <details>
 <summary>
 <h2>🙋🏻 팀 회고</h2>
@@ -183,6 +191,8 @@
 
 </div>
 </details>
+
+
 
 
 
