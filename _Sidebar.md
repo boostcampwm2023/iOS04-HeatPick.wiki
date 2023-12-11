@@ -32,8 +32,16 @@
 <h2>🤷🏻 의사 결정록</h2>
 </summary>
 <div markdown="1">
+- [(예시) 의사결정 과정 ~~~]
+
 </div>
 </details>
+
+
+
+
+
+
 
 <details>
 <summary>
