@@ -20,6 +20,7 @@
 - [Pull requests](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B%ED%85%9C%ED%94%8C%EB%A6%BF%5D-Pull-requests)
 - [개인 회고](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B%ED%85%9C%ED%94%8C%EB%A6%BF%5D-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0)
 - [프로젝트 현황 공유](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B%ED%85%9C%ED%94%8C%EB%A6%BF%5D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%98%84%ED%99%A9-%EA%B3%B5%EC%9C%A0)
+- [트러블 슈팅](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B템플릿%5D-트러블-슈팅)
 
 </div>
 </details>
