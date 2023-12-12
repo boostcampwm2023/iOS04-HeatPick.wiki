@@ -8,3 +8,10 @@
 ## ✅ 결정
 - RIBs
 ![1_XJ6AbpyQ363r2SSAzwlTqA](https://github.com/boostcampwm2023/iOS04-HeatPick/assets/71696675/2a129194-e6fd-4310-b5ce-a4f34c18c47d)
+
+
+## 🤔 이유
+- 프로토콜를 사용하여 추상화
+- composite 패턴으로 다양한 조합 가능
+- 각 객체마다 단일 책임을 지기 때문에 코드 유지보수성과 가독성 향상
+
