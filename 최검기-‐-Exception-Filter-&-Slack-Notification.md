@@ -4,9 +4,11 @@ Exception Filter는 NestJS에서 예외 처리를 중앙화하고 표준화하�
 
 개발을 진행하는 과정에서, 서버 내부에서 예상하지 못한 Internal Error가 발생하는 경우가 많았고 이에 대한 처리가 없는 경우 서버가 다운되는 현상이 계속해서 발생했습니다. 서버가 다운될 때 마다 서버를 재부팅하는 불편한 과정을 줄이기 위해서 이러한 에러들을 한 번에 처리할 방법을 고민하게 되었고, NestJS의 Exception Filter 기능을 알게 되어 적용하기로 하였습니다.
 
-![image](https://github.com/boostcampwm2023/iOS04-HeatPick/assets/51906365/bd174ad8-7dc9-4460-8e97-725e45ec8e37)
+![image](https://github.com/boostcampwm2023/iOS04-HeatPick/assets/51906365/bd174ad8-7dc9-4460-8e97-725e45ec8e37)  
 
-![image](https://github.com/boostcampwm2023/iOS04-HeatPick/assets/51906365/42680e09-df65-4307-8aea-470dadbd0f45)
+
+![image](https://github.com/boostcampwm2023/iOS04-HeatPick/assets/51906365/42680e09-df65-4307-8aea-470dadbd0f45)  
+
 위와 같이 코드를 구성하여, throw된 모든 에러에 대해 에러 코드, 타임스탬프, 메세지를 담은 response를 client측으로 송신하게 하였습니다.
 
 동시에 서버에서 발생한 구체적인 에러정보를 iOS팀과 공유하기 위해 Slack에 에러 메세지를 전송하는 기능을 추가하였습니다.
