@@ -260,7 +260,7 @@
 ### 5주차
 - [이준복]()
 - [임정민](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B5주차-개인회고%5D-임정민)
-- [홍성준]()
+- [홍성준](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B5%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%5D-%ED%99%8D%EC%84%B1%EC%A4%80)
 - [정세호]()
 - [최검기]()
 
