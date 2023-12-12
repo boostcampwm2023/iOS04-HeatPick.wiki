@@ -1,7 +1,5 @@
 # 🔥 HEAT PICK WIKI 🔥
 
-# 🔥 HeatPick 팀원
-
 | 🍎 iOS | 🍎 iOS | 🍎 iOS | 🌐 Backend | 🌐 Backend |
 | :--: | :--: | :--: | :--: | :--: |
 | S029_이준복 | S031_임정민 | S042_홍성준 | J138_정세호 | J154_최검기 |
