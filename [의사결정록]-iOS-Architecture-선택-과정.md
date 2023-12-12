@@ -18,4 +18,4 @@
 ## 🤔 우려되는 점
 - 러닝커브가 높다
 - RIBs는 RxSwift가 포함되어 있는데 외부 라이브러리를 사용하면 안된다는 제한사항이 있다.
-  - RxSwift를 걷어내고 Combine으로 대체된 ModernRIbs 사용
+  - RxSwift를 걷어내고 Combine으로 대체된 ModernRIBs 사용
