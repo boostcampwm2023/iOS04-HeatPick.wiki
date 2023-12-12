@@ -1,6 +1,6 @@
 # 🔥 HEAT PICK WIKI 🔥
 
-# 🧑🏻‍💻 HeatPick 팀원 소개
+# 🔥 HeatPick 팀원
 
 | 🍎 iOS | 🍎 iOS | 🍎 iOS | 🌐 Backend | 🌐 Backend |
 | :--: | :--: | :--: | :--: | :--: |
