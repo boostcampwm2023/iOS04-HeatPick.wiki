@@ -32,23 +32,6 @@
 
 
 
-<details>
-<summary>
-<h2>📇 템플릿</h2>
-</summary>
-<div markdown="1">
-
-- [Issue](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B%ED%85%9C%ED%94%8C%EB%A6%BF%5D-Issue)
-- [Pull requests](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B%ED%85%9C%ED%94%8C%EB%A6%BF%5D-Pull-requests)
-- [개인 회고](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B%ED%85%9C%ED%94%8C%EB%A6%BF%5D-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0)
-- [프로젝트 현황 공유](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B%ED%85%9C%ED%94%8C%EB%A6%BF%5D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%98%84%ED%99%A9-%EA%B3%B5%EC%9C%A0)
-- [트러블 슈팅](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B템플릿%5D-트러블-슈팅)
-- [의사결정록](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B%ED%85%9C%ED%94%8C%EB%A6%BF%5D-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95%EB%A1%9D)
-
-</div>
-</details>
-
-
 
 
 
@@ -301,6 +284,27 @@
 - [홍성준](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B5%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%5D-%ED%99%8D%EC%84%B1%EC%A4%80)
 - [정세호]()
 - [최검기]()
+
+</div>
+</details>
+
+
+
+
+
+
+<details>
+<summary>
+<h2>📇 템플릿</h2>
+</summary>
+<div markdown="1">
+
+- [Issue](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B%ED%85%9C%ED%94%8C%EB%A6%BF%5D-Issue)
+- [Pull requests](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B%ED%85%9C%ED%94%8C%EB%A6%BF%5D-Pull-requests)
+- [개인 회고](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B%ED%85%9C%ED%94%8C%EB%A6%BF%5D-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0)
+- [프로젝트 현황 공유](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B%ED%85%9C%ED%94%8C%EB%A6%BF%5D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%98%84%ED%99%A9-%EA%B3%B5%EC%9C%A0)
+- [트러블 슈팅](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B템플릿%5D-트러블-슈팅)
+- [의사결정록](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B%ED%85%9C%ED%94%8C%EB%A6%BF%5D-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95%EB%A1%9D)
 
 </div>
 </details>
