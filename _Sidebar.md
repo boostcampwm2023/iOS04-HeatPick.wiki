@@ -288,7 +288,7 @@
 
 ### 3주차
 - [홍성준 - 네트워크 요청](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B3%EC%A3%BC%EC%B0%A8-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-%ED%99%8D%EC%84%B1%EC%A4%80)
-
+- [최검기 - Exception Filter, Slack 알림](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%EC%B5%9C%EA%B2%80%EA%B8%B0-%E2%80%90-Exception-Filter-&-Slack-Notification)
 ### 4주차
 - [홍성준 - 인증 토큰 에러](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B4%EC%A3%BC%EC%B0%A8-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-%ED%99%8D%EC%84%B1%EC%A4%80)
 
