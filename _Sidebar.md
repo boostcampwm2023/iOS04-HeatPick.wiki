@@ -51,7 +51,7 @@
 <h2>🤷🏻 의사 결정록</h2>
 </summary>
 <div markdown="1">
-- [(예시) 의사결정 과정 ~~~]
+- [RIBs 선택과정](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95%EB%A1%9D%5D-%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90%EB%A1%9C-RIBs%EB%A5%BC-%EC%84%A0%ED%83%9D%ED%95%9C-%EA%B3%BC%EC%A0%95)
 
 </div>
 </details>
