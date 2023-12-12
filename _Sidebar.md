@@ -54,6 +54,40 @@
 
 <details>
 <summary>
+<h2>🫠 트러블 슈팅</h2>
+</summary>
+<div markdown="1">
+
+### 1주차
+- [(예시)이준복 - 제목](링크)
+- [홍성준 - 아키텍처 구조](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B1%EC%A3%BC%EC%B0%A8-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-%ED%99%8D%EC%84%B1%EC%A4%80)
+
+### 2주차
+- [홍성준 - 모듈 템플릿](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B2%EC%A3%BC%EC%B0%A8-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-%ED%99%8D%EC%84%B1%EC%A4%80)
+- [정세호, 최검기 - BE 이미지 처리](https://jolly-restaurant-d2f.notion.site/NestJS-c8af499ca65846ae88794095f9f78e40?pvs=4)
+
+### 3주차
+- [홍성준 - 네트워크 요청](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B3%EC%A3%BC%EC%B0%A8-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-%ED%99%8D%EC%84%B1%EC%A4%80)
+- [최검기 - Exception Filter, Slack 알림](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%EC%B5%9C%EA%B2%80%EA%B8%B0-%E2%80%90-Exception-Filter-&-Slack-Notification)
+### 4주차
+- [홍성준 - 인증 토큰 에러](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B4%EC%A3%BC%EC%B0%A8-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-%ED%99%8D%EC%84%B1%EC%A4%80)
+
+### 5주차
+- [홍성준 - Swipe Back](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B5%EC%A3%BC%EC%B0%A8-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-%ED%99%8D%EC%84%B1%EC%A4%80)
+- [정세호 - Push Server-1](https://jolly-restaurant-d2f.notion.site/1-aa4d006da0e743ed91fb417dd868e5f6?pvs=4)
+
+</div>
+</details>
+
+
+
+
+
+
+
+
+<details>
+<summary>
 <h2>🤔 기획 회의록</h2>
 </summary>
 <div markdown="1">
@@ -267,38 +301,6 @@
 - [홍성준](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B5%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%5D-%ED%99%8D%EC%84%B1%EC%A4%80)
 - [정세호]()
 - [최검기]()
-
-</div>
-</details>
-
-
-
-
-
-
-<details>
-<summary>
-<h2>🫠 트러블 슈팅</h2>
-</summary>
-<div markdown="1">
-
-### 1주차
-- [(예시)이준복 - 제목](링크)
-- [홍성준 - 아키텍처 구조](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B1%EC%A3%BC%EC%B0%A8-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-%ED%99%8D%EC%84%B1%EC%A4%80)
-
-### 2주차
-- [홍성준 - 모듈 템플릿](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B2%EC%A3%BC%EC%B0%A8-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-%ED%99%8D%EC%84%B1%EC%A4%80)
-- [정세호, 최검기 - BE 이미지 처리](https://jolly-restaurant-d2f.notion.site/NestJS-c8af499ca65846ae88794095f9f78e40?pvs=4)
-
-### 3주차
-- [홍성준 - 네트워크 요청](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B3%EC%A3%BC%EC%B0%A8-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-%ED%99%8D%EC%84%B1%EC%A4%80)
-- [최검기 - Exception Filter, Slack 알림](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%EC%B5%9C%EA%B2%80%EA%B8%B0-%E2%80%90-Exception-Filter-&-Slack-Notification)
-### 4주차
-- [홍성준 - 인증 토큰 에러](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B4%EC%A3%BC%EC%B0%A8-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-%ED%99%8D%EC%84%B1%EC%A4%80)
-
-### 5주차
-- [홍성준 - Swipe Back](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B5%EC%A3%BC%EC%B0%A8-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-%ED%99%8D%EC%84%B1%EC%A4%80)
-- [정세호 - Push Server-1](https://jolly-restaurant-d2f.notion.site/1-aa4d006da0e743ed91fb417dd868e5f6?pvs=4)
 
 </div>
 </details>
