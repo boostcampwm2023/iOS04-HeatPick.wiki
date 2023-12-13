@@ -1,0 +1,21 @@
+## 🖼️ 배경
+- #9
+- Tuist 사용으로 인한 Cocoapods 사용 불가
+
+## 🫠 트러블
+- NaverLogin-SDK-iOS를 네이버측에서 SPM에선 지원해주지 않고 Cocoapods로만 지원해줌
+
+
+## 🏃🏻 시도했던 방법
+- Tuist에서 Cocoapods을 사용할 수 있는 방법을 찾아보았으나 Tuist가 3.x 버전으로 넘어오면서 더 이상 지원해주지 않음
+  - 별도의 podfile을 작성하여 pod을 적용시키면 가능하다는 글 발견
+
+## ✅ 솔루션
+- 이슈를 찾아보니 임시방편으로 다른 사용자 분이 SPM으로 감싸준 것을 발견하여 사용
+
+
+
+## 🔗 참고자료
+- [NaverLogin-SDK-iOS SPM 미지원 이슈](https://github.com/naver/naveridlogin-sdk-ios/issues/21)
+- [NaverLogin-SDK-iOS-SPM](https://github.com/kyungkoo/naveridlogin-ios-sp)
+- [Tuist에서 외부라이브러리 가져오기](https://cheonsong.tistory.com/17)
