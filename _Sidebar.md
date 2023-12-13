@@ -102,14 +102,14 @@
 - [11월 30일 (목)](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B4%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-11%EC%9B%94-30%EC%9D%BC-(%EB%AA%A9))
 
 ### 5주차
-- [12월 04일 (월)](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B5%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-12%EC%9B%94-04%EC%9D%BC-%EC%9B%94%EC%9A%94%EC%9D%BC)
-- [12월 05일 (화)](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B5%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-12%EC%9B%94-05%EC%9D%BC-%ED%99%94%EC%9A%94%EC%9D%BC)
-- [12월 06일 (수)](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B5%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-12%EC%9B%94-06%EC%9D%BC-%EC%88%98%EC%9A%94%EC%9D%BC)
-- [12월 07일 (목)](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B5%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-12%EC%9B%94-07%EC%9D%BC-%EB%AA%A9%EC%9A%94%EC%9D%BC)
+- [12월 04일 (월)](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B5%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-12%EC%9B%94-04%EC%9D%BC-(%EC%9B%94))
+- [12월 05일 (화)](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B5%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-12%EC%9B%94-05%EC%9D%BC-(%ED%99%94))
+- [12월 06일 (수)](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B5%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-12%EC%9B%94-06%EC%9D%BC-(%EC%88%98))
+- [12월 07일 (목)](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B5%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-12%EC%9B%94-07%EC%9D%BC-(%EB%AA%A9))
 
 ### 6주차
-- [12 11일 (월)]()
-- [12 12일 (화)](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B6주차-데일리-스크럼%5D-12월-12일-화요일)
+- [12 11일 (월)](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B6%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-12%EC%9B%94-11%EC%9D%BC-(%EC%9B%94))
+- [12 12일 (화)](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B6%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-12%EC%9B%94-12%EC%9D%BC-(%ED%99%94))
 - [12 13일 (수)]()
 - [12 14일 (목)]()
 
@@ -131,7 +131,7 @@
 
 # 👀 프로젝트 현황 공유
 - [11월 10일 (금) - HeatPick 팀 및 프로젝트 소개](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B1%EC%A3%BC%EC%B0%A8-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%98%84%ED%99%A9-%EA%B3%B5%EC%9C%A0%5D-11%EC%9B%94-10%EC%9D%BC-(%EA%B8%88))
-- [11월 17일 (금)](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B2%EC%A3%BC%EC%B0%A8-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%98%84%ED%99%A9-%EA%B3%B5%EC%9C%A0%5D-11%EC%9B%94-17%EC%9D%BC-(%EA%B8%88))
+- [11월 17일 (금) - 개발 사항 공유 및 기술 소개](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B2%EC%A3%BC%EC%B0%A8-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%98%84%ED%99%A9-%EA%B3%B5%EC%9C%A0%5D-11%EC%9B%94-17%EC%9D%BC-(%EA%B8%88))
 - [11월 24일 (금)](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B3%EC%A3%BC%EC%B0%A8-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%98%84%ED%99%A9-%EA%B3%B5%EC%9C%A0%5D-11%EC%9B%94-24%EC%9D%BC-(%EA%B8%88))
 - [12월 01일 (금)](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B4%EC%A3%BC%EC%B0%A8-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%98%84%ED%99%A9%EA%B3%B5%EC%9C%A0%5D-12%EC%9B%94-01%EC%9D%BC-(%EA%B8%88))
 - [12월 08일 (금)](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B5%EC%A3%BC%EC%B0%A8-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%98%84%ED%99%A9-%EA%B3%B5%EC%9C%A0%5D-12%EC%9B%94-8%EC%9D%BC-(%EA%B8%88))
