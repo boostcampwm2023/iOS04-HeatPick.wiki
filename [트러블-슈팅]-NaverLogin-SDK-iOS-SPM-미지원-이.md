@@ -12,6 +12,7 @@
 
 ## ✅ 솔루션
 - 이슈를 찾아보니 임시방편으로 다른 사용자 분이 SPM으로 감싸준 것을 발견하여 사용
+- [NaverLogin-SDK-iOS-SPM](https://github.com/kyungkoo/naveridlogin-ios-sp)
 - 이제는 지원을 해준다고 합니다 ,,,,,  
 <img width="826" alt="스크린샷 2023-12-13 오후 3 17 11" src="https://github.com/boostcampwm2023/iOS04-HeatPick/assets/71696675/defc8008-9dc0-47ee-8c00-10d66f33edec">
 
@@ -19,5 +20,4 @@
 
 ## 🔗 참고자료
 - [NaverLogin-SDK-iOS SPM 미지원 이슈](https://github.com/naver/naveridlogin-sdk-ios/issues/21)
-- [NaverLogin-SDK-iOS-SPM](https://github.com/kyungkoo/naveridlogin-ios-sp)
 - [Tuist에서 외부라이브러리 가져오기](https://cheonsong.tistory.com/17)
