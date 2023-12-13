@@ -18,10 +18,12 @@ HTTP 응답 자체에 구체적인 메세지를 담는 방법도 있지만, 이�
 
 따라서 서버 내부에서 발생하는 구체적인 에러는 개발을 진행하고 있는 팀원들끼리만 공유하기 위해 Slack으로 에러 메세지를 전달하는 기능을 구현하였습니다.
 
-![image](https://github.com/boostcampwm2023/iOS04-HeatPick/assets/51906365/fc5d12d2-025e-4bd7-b713-b8bf3dfce7bf)
+![image](https://github.com/boostcampwm2023/iOS04-HeatPick/assets/51906365/fc5d12d2-025e-4bd7-b713-b8bf3dfce7bf)  
+
 위와 같이, SlackUrlHook을 사용하여 미리 만들어둔 채널로 에러 메세지가 전송될 수 있도록 하였습니다.
 
-다음과 같이 구체적인 에러 메세지를 슬랙에서 확인할 수 있습니다.
+다음과 같이 구체적인 에러 메세지를 슬랙에서 확인할 수 있습니다.  
+
 ![image](https://github.com/boostcampwm2023/iOS04-HeatPick/assets/51906365/a4f6d878-d6c4-455c-b99e-98077c76cc7a)
 
 
