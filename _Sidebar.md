@@ -23,7 +23,7 @@
 # 🫠 트러블 슈팅
 ### 1주차
 - [NaverLogin-SDK-iOS SPM 미지원 이슈](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-NaverLogin-SDK-iOS-SPM-%EB%AF%B8%EC%A7%80%EC%9B%90-%EC%9D%B4%EC%8A%88)
-- [홍성준 - 아키텍처 구조](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B1%EC%A3%BC%EC%B0%A8-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-%ED%99%8D%EC%84%B1%EC%A4%80)
+- [홍성준 - 힛픽팀의 아키텍처 구조](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B1%EC%A3%BC%EC%B0%A8-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-%ED%99%8D%EC%84%B1%EC%A4%80)
 - [홍성준 - 생산성 있는 네트워크](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B1%EC%A3%BC%EC%B0%A8-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-%ED%99%8D%EC%84%B1%EC%A4%80-(%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC))
 
 ### 2주차
