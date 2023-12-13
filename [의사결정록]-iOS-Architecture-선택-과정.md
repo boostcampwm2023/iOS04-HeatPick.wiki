@@ -9,6 +9,7 @@
 - RIBs
 ![1_XJ6AbpyQ363r2SSAzwlTqA](https://github.com/boostcampwm2023/iOS04-HeatPick/assets/71696675/2a129194-e6fd-4310-b5ce-a4f34c18c47d)
 
+- 클린 아키텍처
 
 ## 🤷🏻 이유
 - 프로토콜를 사용하여 추상화
