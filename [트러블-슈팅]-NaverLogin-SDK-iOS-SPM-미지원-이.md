@@ -12,6 +12,8 @@
 
 ## ✅ 솔루션
 - 이슈를 찾아보니 임시방편으로 다른 사용자 분이 SPM으로 감싸준 것을 발견하여 사용
+- 이제는 지원을 해준다고 합니다 ,,,,,  
+<img width="826" alt="스크린샷 2023-12-13 오후 3 17 11" src="https://github.com/boostcampwm2023/iOS04-HeatPick/assets/71696675/defc8008-9dc0-47ee-8c00-10d66f33edec">
 
 
 
