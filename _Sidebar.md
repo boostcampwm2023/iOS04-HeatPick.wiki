@@ -27,6 +27,7 @@
 
 ### 2주차
 - [홍성준 - 모듈 템플릿](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B2%EC%A3%BC%EC%B0%A8-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-%ED%99%8D%EC%84%B1%EC%A4%80)
+- [홍성준 - 네트워크](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B1%EC%A3%BC%EC%B0%A8-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-%ED%99%8D%EC%84%B1%EC%A4%80-(%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC))
 - [이준복 - NaverMap-SDK-iOS SPM만들기](https://junbok97.tistory.com/314)
 - [정세호, 최검기 - BE 이미지 처리](https://jolly-restaurant-d2f.notion.site/NestJS-c8af499ca65846ae88794095f9f78e40?pvs=4)
 
