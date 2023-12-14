@@ -85,7 +85,9 @@ EXPOSE 3000
 # Start the app
 CMD ["npm", "start"]
 ```
-![image](https://github.com/boostcampwm2023/iOS04-HeatPick/assets/51906365/fc8794d5-dfaa-4b98-95b2-dcd31f94106c)
+  
+![image](https://github.com/boostcampwm2023/iOS04-HeatPick/assets/51906365/fc8794d5-dfaa-4b98-95b2-dcd31f94106c)  
+
 정상적으로 액션이 수행되는 것을 확인할 수 있다.
 
 
