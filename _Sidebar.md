@@ -66,6 +66,12 @@
 - [모듈화](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B의사결정록%5D-모듈화)
 
 ### 🌐 Backend 
+- [DB 선택 과정](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/DB-%EC%84%A0%ED%83%9D-%EA%B3%BC%EC%A0%95)
+- [TypeORM 선택 이유](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/ORM%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%9C-%EC%9D%B4%EC%9C%A0)
+- [Docker 선택 이유](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/Docker%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%9C-%EC%9D%B4%EC%9C%A0)
+- [Github Action 선택 이유](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/Github-Action%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%9C-%EC%9D%B4%EC%9C%A0)
+- [DB서버와 서비스 서버를 분리한 이유](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%84%9C%EB%B2%84%EC%99%80-DB-%EC%84%9C%EB%B2%84%EB%A5%BC-%EB%B6%84%EB%A6%AC%ED%95%9C-%EC%9D%B4%EC%9C%A0)
+- [자동완성을 위한 Trie 구조를 제거하고, naver cloud search로 대체한 이유](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%EC%9E%90%EB%8F%99%EC%99%84%EC%84%B1%EC%9D%84-%EC%9C%84%ED%95%9C-Trie-%EA%B5%AC%EC%A1%B0%EB%A5%BC-%EC%A0%9C%EA%B1%B0%ED%95%98%EA%B3%A0,-naver-cloud-search%EB%A1%9C-%EB%8C%80%EC%B2%B4%ED%95%9C-%EC%9D%B4%EC%9C%A0)
 
 
 
