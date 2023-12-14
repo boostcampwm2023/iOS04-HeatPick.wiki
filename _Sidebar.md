@@ -71,7 +71,7 @@
 - [2주차 목표 - UI 및 DB 구축](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B2%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%EB%AA%A9%ED%91%9C%5D-11%EC%9B%94-13%EC%9D%BC(%EC%9B%94))
 - [3주차 목표 - 백엔드와 서비스 연결](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B3%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%EB%AA%A9%ED%91%9C%5D--11%EC%9B%94-20%EC%9D%BC-(%EC%9B%94))
 - [4주차 목표 - QA 해보기](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B4%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%EB%AA%A9%ED%91%9C%5D-11%EC%9B%94-27%EC%9D%BC-(%EC%9B%94))
-- [5주차 목표 - 버그픽스](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/5주차-목표)
+- [5주차 목표 - 버그픽스](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B5%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%EB%AA%A9%ED%91%9C%1D%5D-12%EC%9B%94-4%EC%9D%BC-(%EC%9B%94))
 
 
 
