@@ -1,6 +1,6 @@
 # Query Builder
-TypeORM의 쿼리빌더는 SQL 쿼리를 생성하고 실행하는데 사용되는 tool이다.
-TypeORM은 find, save 등 단순한 SQL쿼리를 수행할 수 있는 기본적인 함수를 가지고 있으나, 복잡한 SQL 쿼리를 작성하는데 있어서는 많은 어려움이 있다. 
+TypeORM의 쿼리빌더는 SQL 쿼리를 생성하고 실행하는데 사용되는 tool이다.  
+TypeORM은 find, save 등 단순한 SQL쿼리를 수행할 수 있는 기본적인 함수를 가지고 있으나, 복잡한 SQL 쿼리를 작성하는데 있어서는 많은 어려움이 있다.   
 따라서 이러한 경우 Query Builder 기능을 사용하여 SQL 쿼리문을 작성한다.
 
 ## 예시(추천 스토리)
