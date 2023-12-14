@@ -32,7 +32,7 @@
 - [홍성준 - 클러스터링](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B5%EC%A3%BC%EC%B0%A8-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-%ED%99%8D%EC%84%B1%EC%A4%80-(%ED%81%B4%EB%9F%AC%EC%8A%A4%ED%84%B0%EB%A7%81))
 - [정세호 - Push Server-1](https://jolly-restaurant-d2f.notion.site/1-aa4d006da0e743ed91fb417dd868e5f6?pvs=4)
 - [정세호 - Push Server-2](https://jolly-restaurant-d2f.notion.site/2-4face9d0445743c1abe45caee63f3a7d?pvs=4)
-
+- [이준복 - 백엔드 지식의 중요성](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B5%EC%A3%BC%EC%B0%A8-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-%EC%9D%B4%EC%A4%80%EB%B3%B5-%E2%80%90-%EB%B0%B1%EC%97%94%EB%93%9C-%EC%A7%80%EC%8B%9D%EC%9D%98-%EC%A4%91%EC%9A%94%EC%84%B1)
 
 
 
