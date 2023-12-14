@@ -63,6 +63,7 @@
 - [Architecture 선택 과정](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95%EB%A1%9D%5D-iOS-Architecture-%EC%84%A0%ED%83%9D-%EA%B3%BC%EC%A0%95)
 - [Tuist 선택 과정](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95%EB%A1%9D%5D-Tuist)
 - [빠르게 빠르게 vs 깊게](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B의사결정록%5D-iOS-개발-빠르게-빠르게-vs-깊게)
+- [모듈화](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B의사결정록%5D-모듈화)
 
 ### 🌐 Backend 
 
