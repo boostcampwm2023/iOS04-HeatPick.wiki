@@ -5,8 +5,7 @@
 - 📝 [API](https://junbok97.notion.site/junbok97/HeatPick-API-5773319977624e3f898bc3952ed6080e)
 - 🏝️ [그라운드 룰](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%F0%9F%8F%9D%EF%B8%8F-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 - 📜 [코드 컨벤션](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%F0%9F%93%9C%08-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
-
-
+- 🫡 [마무리 소감](https://github.com/boostcampwm2023/iOS04-HeatPick/wiki/%5B6%EC%A3%BC%EC%B0%A8-%EB%A7%88%EB%AC%B4%EB%A6%AC-%EC%86%8C%EA%B0%90%5D)
 
 # 🫠 트러블 슈팅
 ### 1주차
